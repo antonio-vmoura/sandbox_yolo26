@@ -1,0 +1,61 @@
+set,quantity,value,ci_lo,ci_hi
+test_optimized,oracle_jsi,0.889411838102171,0.8836735441469201,0.8949753476800961
+test_optimized,sam3_jsi,0.8489740467662743,,
+test_optimized,images,1000.0,,
+test_optimized,all_systems_below_0.65,17.0,,
+test_optimized,sam3_below_0.65,73.0,,
+test_optimized,sam3_below_0.65_shared_by_>=5_lightweight,35.0,,
+test_optimized,sam3_worst_system,44.0,,
+test_optimized,unet_fails_yolo26l_not,92.0,,
+test_optimized,yolo26l_fails_unet_not,41.0,,
+test_optimized,unet_and_yolo26l_fail,70.0,,
+test_optimized,best_system_count:SAM 3,388.0,,
+test_optimized,best_system_count:U-Net,168.0,,
+test_optimized,best_system_count:YOLO26-n,91.0,,
+test_optimized,best_system_count:YOLO26-x,89.0,,
+test_optimized,best_system_count:YOLO26-s,89.0,,
+test_optimized,best_system_count:YOLO26-m,89.0,,
+test_optimized,best_system_count:YOLO26-l,86.0,,
+test_optimized,oracle_jsi:U-Net+YOLO26-s,0.8441324738083011,0.8355500278461115,0.8525713198793844
+test_optimized,oracle_jsi:U-Net+YOLO26-l,0.8476645585838717,0.8395676950827923,0.8554922945026675
+test_optimized,oracle_jsi:U-Net+SAM 3,0.8626161268301915,0.8551081335274316,0.8701881527756737
+test_baseline,oracle_jsi,0.8892820310978025,0.8835491503230619,0.894738101860647
+test_baseline,sam3_jsi,0.8546326858118602,,
+test_baseline,images,1000.0,,
+test_baseline,all_systems_below_0.65,21.0,,
+test_baseline,sam3_below_0.65,65.0,,
+test_baseline,sam3_below_0.65_shared_by_>=5_lightweight,35.0,,
+test_baseline,sam3_worst_system,44.0,,
+test_baseline,unet_fails_yolo26l_not,89.0,,
+test_baseline,yolo26l_fails_unet_not,47.0,,
+test_baseline,unet_and_yolo26l_fail,71.0,,
+test_baseline,best_system_count:SAM 3,369.0,,
+test_baseline,best_system_count:U-Net,271.0,,
+test_baseline,best_system_count:YOLO26-x,109.0,,
+test_baseline,best_system_count:YOLO26-l,84.0,,
+test_baseline,best_system_count:YOLO26-n,64.0,,
+test_baseline,best_system_count:YOLO26-m,62.0,,
+test_baseline,best_system_count:YOLO26-s,41.0,,
+test_baseline,oracle_jsi:U-Net+YOLO26-s,0.8481926757419684,0.8400157013082897,0.856286532566549
+test_baseline,oracle_jsi:U-Net+YOLO26-l,0.852445576946945,0.8441772743230765,0.8605876792456691
+test_baseline,oracle_jsi:U-Net+SAM 3,0.8706449046555368,0.863125177735157,0.8780380214107051
+cv_baseline,oracle_jsi,0.8930716156024908,0.8893701034764105,0.8966913102172546
+cv_baseline,sam3_jsi,0.8461269575210935,,
+cv_baseline,images,2694.0,,
+cv_baseline,all_systems_below_0.65,67.0,,
+cv_baseline,sam3_below_0.65,197.0,,
+cv_baseline,sam3_below_0.65_shared_by_>=5_lightweight,98.0,,
+cv_baseline,sam3_worst_system,498.0,,
+cv_baseline,unet_fails_yolo26l_not,180.0,,
+cv_baseline,yolo26l_fails_unet_not,78.0,,
+cv_baseline,unet_and_yolo26l_fail,146.0,,
+cv_baseline,best_system_count:SAM 3,755.0,,
+cv_baseline,best_system_count:YOLO26-m,350.0,,
+cv_baseline,best_system_count:U-Net,331.0,,
+cv_baseline,best_system_count:YOLO26-x,331.0,,
+cv_baseline,best_system_count:YOLO26-l,317.0,,
+cv_baseline,best_system_count:YOLO26-n,305.0,,
+cv_baseline,best_system_count:YOLO26-s,305.0,,
+cv_baseline,oracle_jsi:U-Net+YOLO26-s,0.8585171098794453,0.8535420110049804,0.8631977686259734
+cv_baseline,oracle_jsi:U-Net+YOLO26-l,0.8602525716294618,0.8552731944041116,0.8647289355987815
+cv_baseline,oracle_jsi:U-Net+SAM 3,0.8647462335188759,0.8600859899191925,0.8692590766971395

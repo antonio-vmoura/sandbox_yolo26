@@ -1,0 +1,15 @@
+system,variant,n_images,jsi_lt_0_65,jsi_ge_0_65,share_ge_0_65_pct,jsi_median
+U-Net,baseline,1000,160,840,84.0,0.8728
+U-Net,optimized,1000,162,838,83.8,0.8594
+SAM 3,baseline,1000,65,935,93.5,0.8953
+SAM 3,optimized,1000,73,927,92.7,0.8922
+YOLO26-n,baseline,1000,133,867,86.7,0.8432
+YOLO26-n,optimized,1000,234,766,76.6,0.8456
+YOLO26-s,baseline,1000,109,891,89.1,0.8540
+YOLO26-s,optimized,1000,124,876,87.6,0.8453
+YOLO26-m,baseline,1000,119,881,88.1,0.8455
+YOLO26-m,optimized,1000,135,865,86.5,0.8396
+YOLO26-l,baseline,1000,118,882,88.2,0.8560
+YOLO26-l,optimized,1000,111,889,88.9,0.8448
+YOLO26-x,baseline,1000,145,855,85.5,0.8409
+YOLO26-x,optimized,1000,131,869,86.9,0.8639

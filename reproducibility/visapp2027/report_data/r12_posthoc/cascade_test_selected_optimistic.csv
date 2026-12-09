@@ -1,0 +1,4 @@
+gate,threshold_chosen_on_test,test_variant,referred,cascade_jsi,est_mean_latency_fp32_ms
+YOLO26-n,0.7,optimized,0.449,0.8316426003008083,284.10060162004083
+YOLO26-n,0.8,optimized,0.559,0.839225701408069,350.87077371124184
+YOLO26-s,0.9,optimized,0.435,0.8241425539314071,275.73969647753984
